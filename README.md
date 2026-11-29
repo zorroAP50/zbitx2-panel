@@ -24,6 +24,8 @@ Przytrzymaj przycisk enkodera, aby wybrać pole. Naciśnij krótko, aby je aktyw
 
 Ilustracja przedstawia interfejs z danymi demonstracyjnymi.
 
+**Uwagi mile widziane.** Błędy i propozycje zmian możesz zgłaszać w [Issues](https://github.com/zorroAP50/zbitx2-panel/issues).
+
 ## English
 
 Alternative firmware for the **zBitx V2 front panel with a Raspberry Pi Pico W and a 480 × 320 ILI9488 display**. The panel supports touchscreen input and a single rotary encoder with a push button.
@@ -43,6 +45,8 @@ Alternative firmware for the **zBitx V2 front panel with a Raspberry Pi Pico W a
 Hold the encoder button to enter control selection. Press briefly to activate the selected control. A short press while the VFO readout is active opens the frequency keypad.
 
 The illustration shows the interface layout with demonstration data.
+
+**Feedback is welcome.** Use [Issues](https://github.com/zorroAP50/zbitx2-panel/issues) for bug reports and suggestions.
 
 ### Upstream project / Projekt bazowy
 
